@@ -1,0 +1,29 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+.next/
+.out/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.log
+
+# Misc
+coverage/
+.cache/
